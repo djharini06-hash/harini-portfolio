@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact page for Harini's personal portfolio.">
+  <meta name="author" content="Harini">
+  <title>Contact | Harini</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Harini portfolio home">Harini<span>.</span></a>
+    <nav aria-label="Main navigation"><ul class="nav-list">
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li><li><a aria-current="page" href="contact.html">Contact</a></li>
+    </ul></nav>
+  </header>
+  <main id="main" class="section page narrow">
+    <p class="eyebrow">LET'S CONNECT</p>
+    <h1>Contact Me</h1>
+    <p class="lead">Use the form below to prepare a message.</p>
+    <form class="contact-form" action="mailto:your-email@example.com" method="post" enctype="text/plain">
+      <label for="name">Your name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required>
+      <label for="email">Your email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+      <label for="message">Your message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+      <button class="button" type="submit">Send message</button>
+    </form>
+    <p class="form-note">Before publishing, replace <code>your-email@example.com</code> in this page with your own email address.</p>
+  </main>
+  <footer class="site-footer"><p>© 2026 Harini. Personal portfolio.</p></footer>
+</body>
+</html>
