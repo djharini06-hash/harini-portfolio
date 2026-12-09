@@ -1,24 +1,24 @@
-HARINI - PERSONAL PORTFOLIO WEBSITE
+HARINI PORTFOLIO — TASK 2
+Advanced CSS3 & Responsive Architecture
 
-Pages:
-1. index.html - Home
-2. about.html - About
-3. projects.html - Projects
-4. contact.html - Contact
+Files:
+- index.html, about.html, projects.html, contact.html
+- styles.css
+- script.js
 
-How to view:
-1. Extract this ZIP file.
-2. Open the Harini_Portfolio_Website folder.
-3. Double-click index.html. It will open in your browser.
+Features added:
+- CSS custom properties (variables) for consistent colors and spacing
+- Light / dark theme toggle, saved in the browser
+- Flexbox navigation and action rows
+- CSS Grid card layouts
+- Mobile-first responsive breakpoints for phone, tablet, and desktop
+- Sticky translucent header, hover transitions, focus styles, reduced-motion support
+- Responsive mobile navigation
 
-Included:
-- Semantic HTML5 elements: header, nav, main, section, article, footer
-- Accessible navigation, skip link, labels and keyboard focus styles
-- Responsive CSS layout
-- SEO-friendly title and description meta tags
+How to preview:
+1. Extract this ZIP.
+2. Open index.html in a browser.
 
-Before final submission:
-- Open contact.html and replace your-email@example.com with your email address.
-- Review the About and Projects text and edit anything you want.
-- Upload all files and the assets folder to your existing GitHub repository named harini-portfolio.
-- Submit the public repository URL in the Thiranex portal.
+How to publish:
+Upload/replace the files in the existing GitHub repository and commit the changes.
+The contact form prepares an email in the visitor's email app; it does not store submissions.

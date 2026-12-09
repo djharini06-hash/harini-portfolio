@@ -1,37 +1,26 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Contact page for Harini's personal portfolio.">
-  <meta name="author" content="Harini">
-  <title>Contact | Harini</title>
-  <link rel="stylesheet" href="assets/style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Contact Harini through the accessible contact form on her student portfolio.">
+<title>Contact | Harini</title><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Harini portfolio home">Harini<span>.</span></a>
-    <nav aria-label="Main navigation"><ul class="nav-list">
-      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
-      <li><a href="projects.html">Projects</a></li><li><a aria-current="page" href="contact.html">Contact</a></li>
-    </ul></nav>
-  </header>
-  <main id="main" class="section page narrow">
-    <p class="eyebrow">LET'S CONNECT</p>
-    <h1>Contact Me</h1>
-    <p class="lead">Use the form below to prepare a message.</p>
-    <form class="contact-form" action="mailto:your-email@example.com" method="post" enctype="text/plain">
-      <label for="name">Your name</label>
-      <input id="name" name="name" type="text" autocomplete="name" required>
-      <label for="email">Your email</label>
-      <input id="email" name="email" type="email" autocomplete="email" required>
-      <label for="message">Your message</label>
-      <textarea id="message" name="message" rows="5" required></textarea>
-      <button class="button" type="submit">Send message</button>
-    </form>
-    <p class="form-note">Before publishing, replace <code>your-email@example.com</code> in this page with your own email address.</p>
-  </main>
-  <footer class="site-footer"><p>© 2026 Harini. Personal portfolio.</p></footer>
-</body>
-</html>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="nav container" aria-label="Main navigation">
+<a class="brand" href="index.html">Harini<span>.</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+<ul class="nav-links" id="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a aria-current="page" href="contact.html">Contact</a></li></ul>
+<div class="nav-actions"><button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">🌙 Theme</button></div></nav></header>
+<main id="main" class="container page">
+<p class="eyebrow">SAY HELLO</p><h1>Contact me</h1>
+<p class="intro">Have a question or want to connect? You can use this form to prepare an email.</p>
+<form class="contact-form" id="contact-form">
+<div class="form-row"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+<div class="form-row"><label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+<div class="form-row"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></div>
+<button class="button primary" type="submit">Prepare email</button>
+<p id="form-status" class="form-status" role="status" aria-live="polite">This demo form opens your email app; it does not store messages.</p>
+</form>
+</main>
+<footer class="footer"><div class="container"><p>© <span data-year></span> Harini. Student portfolio.</p></div></footer>
+</body></html>
